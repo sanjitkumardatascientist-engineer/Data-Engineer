@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanjit Kumar – AI Engineer, Data Scientist, Data Engineer</title>
+<meta name="claude:search" content="Colorful personal portfolio website for Sanjit Kumar, an AI engineer, data scientist and multi-cloud data engineer (AWS, Azure, GCP) with 15+ years in IT. Visitors see a vivid gradient hero, an interactive data-to-AI pipeline, skills, a career timeline and color-coded project cards. Bright, playful, modern developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">a
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff8fb;--surface:#fff;--ink:#1b1340;--muted:#5d5683;--line:#eadff5;
+--c1:#6c3df4;--c2:#ff3d81;--c3:#ff9f1c;--c4:#00b8a0;--c5:#2f80ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#140f2e;--surface:#1f1847;--ink:#f6f2ff;--muted:#b9b0e0;--line:#38306b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140f2e;--surface:#1f1847;--ink:#f6f2ff;--muted:#b9b0e0;--line:#38306b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.08;margin:0}
+a{color:var(--c1)}
+:focus-visible{outline:3px solid var(--c3);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.hero{background:linear-gradient(135deg,#6c3df4 0%,#ff3d81 55%,#ff9f1c 100%);color:#fff;padding:88px 0 120px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px)}
+.hero::before{width:340px;height:340px;right:-90px;top:-90px;background:rgba(255,255,255,.16)}
+.hero::after{width:220px;height:220px;left:-60px;bottom:-80px;background:rgba(0,184,160,.55)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(46px,10vw,104px);font-weight:800;letter-spacing:-.035em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.chip{padding:6px 14px;border-radius:99px;font-weight:500;font-size:15px;background:rgba(255,255,255,.22);border:1.5px solid rgba(255,255,255,.7)}
+.lede{max-width:58ch;font-size:19px;margin:24px 0 0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:500;text-decoration:none;border:2px solid #fff;color:#fff}
+.btn.p{background:#fff;color:#6c3df4}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:-64px;position:relative;z-index:2}
+.stat{background:var(--surface);border-radius:16px;padding:20px 22px;border-top:6px solid var(--c1);box-shadow:0 10px 30px rgba(108,61,244,.15)}
+.stat:nth-child(2){border-color:var(--c2)}.stat:nth-child(3){border-color:var(--c4)}.stat:nth-child(4){border-color:var(--c3)}
+.stat b{display:block;font:800 30px "Bricolage Grotesque",sans-serif}
+.stat span{color:var(--muted);font-size:15px}
+section{padding:76px 0 0}
+h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin-bottom:28px}
+h2::after{content:"";display:block;width:72px;height:6px;border-radius:6px;margin-top:12px;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3))}
+.pipe{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:24px}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stage{font:inherit;text-align:left;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;transition:transform .15s}
+.stage:hover{transform:translateY(-3px)}
+.stage b{display:block;font:800 19px "Bricolage Grotesque",sans-serif}
+.stage span{font-size:14px;color:var(--muted)}
+.stage[aria-selected="true"]{color:#fff;border-color:transparent;background:var(--k)}
+.stage[aria-selected="true"] span{color:#fff;opacity:.9}
+#detail{margin-top:20px;padding:18px 20px;border-radius:14px;border-left:8px solid var(--k);background:var(--bg)}
+#detail ul{margin:8px 0 0;padding-left:20px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.sk{background:var(--surface);border-radius:18px;padding:22px;border:2px solid var(--line)}
+.sk h3{font-size:21px;margin-bottom:12px;color:var(--k)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:14px;padding:4px 11px;border-radius:99px;background:color-mix(in srgb,var(--k) 14%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--k) 45%,transparent)}
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:4px solid;border-image:linear-gradient(var(--c1),var(--c2),var(--c3),var(--c4)) 1}
+.tl li{position:relative;padding:0 0 30px 14px}
+.tl li::before{content:"";position:absolute;left:-39px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--k);border:3px solid var(--bg)}
+.tl .y{font-weight:500;color:var(--k)}
+.tl h3{font-size:22px;margin:2px 0 6px}
+.tl p{margin:0;color:var(--muted);max-width:62ch}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{background:var(--surface);border-radius:20px;overflow:hidden;border:2px solid var(--line);display:flex;flex-direction:column}
+.card .top{background:var(--k);color:#fff;padding:18px 22px}
+.card .top h3{font-size:22px}
+.card .body{padding:20px 22px 24px}
+.card p{margin:0 0 14px}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+footer{margin-top:84px;background:linear-gradient(135deg,#2f80ff,#6c3df4 55%,#ff3d81);color:#fff;padding:64px 0}
+footer h2::after{background:#fff}
+footer a{color:#fff;font-weight:500}
+@media (max-width:640px){.stages{grid-template-columns:1fr 1fr}.wrap{padding:0 18px}.hero{padding:64px 0 110px}}
+@media (prefers-reduced-motion:reduce){.stage{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<h1>Sanjit Kumar</h1>
+<div class="chips"><span class="chip">AI Engineer</span><span class="chip">Data Scientist</span><span class="chip">Data Engineer</span><span class="chip">Multi-Cloud</span></div>
+<p class="lede">15+ years in the IT industry, turning raw data into production AI across AWS, Azure and GCP. I’ve delivered multiple projects from pipeline to model to live product.</p>
+<div class="cta"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#contact">Hire me</a></div>
+</div></header>
+
+<div class="wrap">
+<div class="stats">
+<div class="stat"><b>15+ years</b><span>in the IT industry</span></div>
+<div class="stat"><b>3 disciplines</b><span>AI, data science, data engineering</span></div>
+<div class="stat"><b>Multiple</b><span>projects shipped to production</span></div>
+<div class="stat"><b>Multi-cloud</b><span>AWS, Azure and GCP</span></div>
+</div>
+
+<section id="how"><h2>How I work</h2>
+<div class="pipe">
+<p style="margin:0 0 16px;color:var(--muted)">Select a stage to see what I build there.</p>
+<div class="stages" role="tablist" aria-label="Pipeline stages"></div>
+<div id="detail" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="skills">
+<div class="sk" style="--k:var(--c1)"><h3>AI and machine learning</h3><div class="tags"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>LLMs</span><span>RAG</span><span>NLP</span><span>Computer vision</span><span>MLOps</span></div></div>
+<div class="sk" style="--k:var(--c2)"><h3>Data science</h3><div class="tags"><span>Statistics</span><span>Forecasting</span><span>A/B testing</span><span>Feature engineering</span><span>SQL</span><span>Dashboards</span></div></div>
+<div class="sk" style="--k:var(--c4)"><h3>Data engineering</h3><div class="tags"><span>Spark</span><span>Kafka</span><span>Airflow</span><span>dbt</span><span>Snowflake</span><span>BigQuery</span><span>Databricks</span></div></div>
+<div class="sk" style="--k:var(--c3)"><h3>Multi-cloud and delivery</h3><div class="tags"><span>AWS</span><span>Azure</span><span>GCP</span><span>SageMaker</span><span>Azure ML</span><span>Vertex AI</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span></div></div>
+</div>
+<p class="note">Tell me your exact tools and I’ll match this list.</p></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="proj">
+<article class="card" style="--k:var(--c1)"><div class="top"><h3>Enterprise LLM assistant</h3></div><div class="body"><p>RAG assistant over internal documents, with evaluation, guardrails and usage tracking.</p><div class="tags" style="--k:var(--c1)"><span>Python</span><span>Vector search</span><span>LLM APIs</span></div></div></article>
+<article class="card" style="--k:var(--c4)"><div class="top"><h3>Real-time data platform</h3></div><div class="body"><p>Streaming ingestion and a governed warehouse feeding analytics and ML from one source of truth.</p><div class="tags" style="--k:var(--c4)"><span>Kafka</span><span>Spark</span><span>Snowflake</span></div></div></article>
+<article class="card" style="--k:var(--c2)"><div class="top"><h3>Predictive models in production</h3></div><div class="body"><p>Forecasting and classification models with automated retraining and drift monitoring.</p><div class="tags" style="--k:var(--c2)"><span>scikit-learn</span><span>MLflow</span><span>AWS</span></div></div></article>
+<article class="card" style="--k:var(--c3)"><div class="top"><h3>Computer vision system</h3></div><div class="body"><p>Image model trained, optimized and served at scale for an operational use case.</p><div class="tags" style="--k:var(--c3)"><span>PyTorch</span><span>Docker</span><span>GPU serving</span></div></div></article>
+<article class="card" style="--k:var(--c5)"><div class="top"><h3>Analytics and BI modernization</h3></div><div class="body"><p>Moved legacy reporting to a modern stack with tested, documented data models.</p><div class="tags" style="--k:var(--c5)"><span>dbt</span><span>Airflow</span><span>BigQuery</span></div></div></article>
+<article class="card" style="--k:var(--c1)"><div class="top"><h3>Your next project</h3></div><div class="body"><p>Share the real details of your projects and I’ll replace these starters with your results.</p></div></article>
+</div></section>
+
+<section id="experience"><h2>Career timeline</h2>
+<ul class="tl">
+<li style="--k:var(--c1)"><span class="y">[Year] – Present</span><h3>[Title], [Company]</h3><p>Lead AI and data initiatives, from LLM products to model deployment and team mentoring.</p></li>
+<li style="--k:var(--c2)"><span class="y">[Year] – [Year]</span><h3>[Title], [Company]</h3><p>Built data science and machine learning solutions from experiment to production.</p></li>
+<li style="--k:var(--c4)"><span class="y">[Year] – [Year]</span><h3>[Title], [Company]</h3><p>Designed data platforms and pipelines for real-time decisions.</p></li>
+<li style="--k:var(--c3)"><span class="y">[Year] – [Year]</span><h3>[Title], [Company]</h3><p>Started in software and data roles that built the engineering foundation.</p></li>
+</ul></section>
+</div>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s build something</h2>
+<p>Open to AI, data science and data engineering roles, consulting and advisory work.</p>
+<p><a href="mailto:you@example.com">you@example.com</a> &nbsp;|&nbsp; <a href="#contact">LinkedIn</a> &nbsp;|&nbsp; <a href="#contact">GitHub</a></p>
+</div></footer>
+
+<script>
+var S=[
+{n:"Ingest",s:"Collect",k:"#6c3df4",d:"Batch and streaming sources into a reliable landing zone.",l:["Kafka and CDC pipelines","API and file ingestion","Schema contracts"]},
+{n:"Transform",s:"Clean and model",k:"#00a58f",d:"Turn messy data into trusted, documented tables.",l:["Spark and dbt transformations","Data quality tests","Warehouse and lakehouse design"]},
+{n:"Model",s:"Learn",k:"#e62d6f",d:"From first experiment to a model worth deploying.",l:["Feature engineering and statistics","Deep learning and LLM work","Evaluation and experiment tracking"]},
+{n:"Serve",s:"Ship and watch",k:"#e07f00",d:"Put models in front of users and keep them healthy.",l:["APIs and batch scoring","CI/CD for ML","Monitoring, drift and cost control"]}];
+var tabs=document.querySelector(".stages"),det=document.getElementById("detail");
+function show(i){
+ [].forEach.call(tabs.children,function(b,j){b.setAttribute("aria-selected",j===i)});
+ var s=S[i];det.style.setProperty("--k",s.k);
+ det.innerHTML="<strong>"+s.d+"</strong><ul>"+s.l.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul>";
+}
+S.forEach(function(s,i){
+ var b=document.createElement("button");b.className="stage";b.style.setProperty("--k",s.k);b.setAttribute("role","tab");
+ b.innerHTML="<b>"+s.n+"</b><span>"+s.s+"</span>";
+ b.onclick=function(){show(i)};tabs.appendChild(b);
+});
+show(0);
+</script>
+</body>
+</html>
